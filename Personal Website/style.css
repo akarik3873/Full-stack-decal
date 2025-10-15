@@ -1,0 +1,151 @@
+
+/*light and dark mode*/
+
+.dark {
+    background-color: black;
+    color: white;
+}
+
+.light {
+    background-color: white;
+    color: black;
+}
+
+
+/*reset*/
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family:calibri;
+  font-size: smaller;
+}
+
+*{
+	text-decoration: none;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+/*navbar*/
+
+
+#navbar{
+    display: flex;
+	position: sticky; 
+    top: 0; 
+    background: rgb(34, 34, 34); 
+    font-family: calibri; 
+    padding-right: 15px;
+    padding-left: 15px; 
+    justify-content: flex-end;
+}
+
+.nav-elems { 
+    padding: 20px;
+    border-radius: 0px;
+    color: gray;
+}
+
+.nav-elems:hover { 
+    background: rgb(96, 96, 96); 
+}
+
+#name{
+    margin-right:auto;
+}
+
+
+
+#mode {
+    background: rgb(34, 34, 34); 
+    border: 0px;
+    height: 25px;
+    width: 25px;
+    padding-top: 24px;
+    padding-bottom: 33px;
+    padding-left: 24px;
+    padding-right: 32px;
+}
+
+#mode:hover {
+    background: rgb(96, 96, 96); 
+}
+
+/*card*/
+#container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /*
+    place-items: center; 
+    align-items:start;
+    min-height: 100vh;
+    */
+}
+
+.card { 
+    display: flex;
+    background-color: gray;
+    margin: 2rem;
+    flex-direction: row;
+    justify-content: start;
+    width: 35rem;
+    background-color: rgb(34, 34, 34);
+}
+
+.bar {
+    width: 30px;    
+    background-color: gray;
+}
+
+
+.card-content {
+    margin: 1rem;
+    width: 90%;
+
+
+}
+
+.item {
+    margin: 15px;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+/*staggering in*/
+
+
+
+/* Box that will animate in */
+.card {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 1.0s ease-out forwards;
+}
+
+/* Define the keyframes */
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/*staggering in closed*/
+
+
+
+
+

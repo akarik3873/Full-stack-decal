@@ -1,0 +1,4 @@
+<ion-icon name="sunny-outline" id = "sun"></ion-icon>
+
+const sunIcon = document.createElement("ion-icon");
+        sunIcon.setAttribute("name", "moon-outline");
